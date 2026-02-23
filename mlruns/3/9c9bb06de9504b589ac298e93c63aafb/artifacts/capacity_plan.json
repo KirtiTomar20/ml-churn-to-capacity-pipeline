@@ -1,0 +1,242 @@
+[
+  {
+    "region": "US-West",
+    "time_slot": "00-04",
+    "servers_allocated": 4,
+    "demand_load": 3.3,
+    "utilization_pct": 95.9,
+    "slot_cost_usd": 40.0
+  },
+  {
+    "region": "US-West",
+    "time_slot": "04-08",
+    "servers_allocated": 5,
+    "demand_load": 2.2,
+    "utilization_pct": 52.2,
+    "slot_cost_usd": 50.0
+  },
+  {
+    "region": "US-West",
+    "time_slot": "08-12",
+    "servers_allocated": 8,
+    "demand_load": 5.3,
+    "utilization_pct": 78.4,
+    "slot_cost_usd": 80.0
+  },
+  {
+    "region": "US-West",
+    "time_slot": "12-16",
+    "servers_allocated": 11,
+    "demand_load": 7.4,
+    "utilization_pct": 79.3,
+    "slot_cost_usd": 110.0
+  },
+  {
+    "region": "US-West",
+    "time_slot": "16-20",
+    "servers_allocated": 14,
+    "demand_load": 10.5,
+    "utilization_pct": 88.4,
+    "slot_cost_usd": 140.0
+  },
+  {
+    "region": "US-West",
+    "time_slot": "20-24",
+    "servers_allocated": 17,
+    "demand_load": 13.6,
+    "utilization_pct": 94.3,
+    "slot_cost_usd": 170.0
+  },
+  {
+    "region": "US-East",
+    "time_slot": "00-04",
+    "servers_allocated": 5,
+    "demand_load": 4.0,
+    "utilization_pct": 94.8,
+    "slot_cost_usd": 47.5
+  },
+  {
+    "region": "US-East",
+    "time_slot": "04-08",
+    "servers_allocated": 8,
+    "demand_load": 2.7,
+    "utilization_pct": 40.3,
+    "slot_cost_usd": 76.0
+  },
+  {
+    "region": "US-East",
+    "time_slot": "08-12",
+    "servers_allocated": 11,
+    "demand_load": 6.6,
+    "utilization_pct": 70.9,
+    "slot_cost_usd": 104.5
+  },
+  {
+    "region": "US-East",
+    "time_slot": "12-16",
+    "servers_allocated": 14,
+    "demand_load": 9.2,
+    "utilization_pct": 77.5,
+    "slot_cost_usd": 133.0
+  },
+  {
+    "region": "US-East",
+    "time_slot": "16-20",
+    "servers_allocated": 17,
+    "demand_load": 13.1,
+    "utilization_pct": 90.7,
+    "slot_cost_usd": 161.5
+  },
+  {
+    "region": "US-East",
+    "time_slot": "20-24",
+    "servers_allocated": 20,
+    "demand_load": 17.0,
+    "utilization_pct": 100.0,
+    "slot_cost_usd": 190.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "00-04",
+    "servers_allocated": 4,
+    "demand_load": 3.3,
+    "utilization_pct": 95.9,
+    "slot_cost_usd": 44.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "04-08",
+    "servers_allocated": 5,
+    "demand_load": 2.2,
+    "utilization_pct": 52.2,
+    "slot_cost_usd": 55.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "08-12",
+    "servers_allocated": 8,
+    "demand_load": 5.3,
+    "utilization_pct": 78.4,
+    "slot_cost_usd": 88.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "12-16",
+    "servers_allocated": 11,
+    "demand_load": 7.4,
+    "utilization_pct": 79.3,
+    "slot_cost_usd": 121.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "16-20",
+    "servers_allocated": 14,
+    "demand_load": 10.5,
+    "utilization_pct": 88.4,
+    "slot_cost_usd": 154.0
+  },
+  {
+    "region": "EU-West",
+    "time_slot": "20-24",
+    "servers_allocated": 17,
+    "demand_load": 13.6,
+    "utilization_pct": 94.3,
+    "slot_cost_usd": 187.0
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "00-04",
+    "servers_allocated": 3,
+    "demand_load": 2.5,
+    "utilization_pct": 97.3,
+    "slot_cost_usd": 31.5
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "04-08",
+    "servers_allocated": 2,
+    "demand_load": 1.7,
+    "utilization_pct": 100.0,
+    "slot_cost_usd": 21.0
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "08-12",
+    "servers_allocated": 5,
+    "demand_load": 4.0,
+    "utilization_pct": 94.8,
+    "slot_cost_usd": 52.5
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "12-16",
+    "servers_allocated": 7,
+    "demand_load": 5.6,
+    "utilization_pct": 93.9,
+    "slot_cost_usd": 73.5
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "16-20",
+    "servers_allocated": 10,
+    "demand_load": 7.9,
+    "utilization_pct": 93.2,
+    "slot_cost_usd": 105.0
+  },
+  {
+    "region": "EU-Central",
+    "time_slot": "20-24",
+    "servers_allocated": 13,
+    "demand_load": 10.3,
+    "utilization_pct": 92.9,
+    "slot_cost_usd": 136.5
+  },
+  {
+    "region": "APAC",
+    "time_slot": "00-04",
+    "servers_allocated": 4,
+    "demand_load": 3.3,
+    "utilization_pct": 95.9,
+    "slot_cost_usd": 48.0
+  },
+  {
+    "region": "APAC",
+    "time_slot": "04-08",
+    "servers_allocated": 5,
+    "demand_load": 2.2,
+    "utilization_pct": 52.2,
+    "slot_cost_usd": 60.0
+  },
+  {
+    "region": "APAC",
+    "time_slot": "08-12",
+    "servers_allocated": 8,
+    "demand_load": 5.3,
+    "utilization_pct": 78.4,
+    "slot_cost_usd": 96.0
+  },
+  {
+    "region": "APAC",
+    "time_slot": "12-16",
+    "servers_allocated": 11,
+    "demand_load": 7.4,
+    "utilization_pct": 79.3,
+    "slot_cost_usd": 132.0
+  },
+  {
+    "region": "APAC",
+    "time_slot": "16-20",
+    "servers_allocated": 14,
+    "demand_load": 10.5,
+    "utilization_pct": 88.4,
+    "slot_cost_usd": 168.0
+  },
+  {
+    "region": "APAC",
+    "time_slot": "20-24",
+    "servers_allocated": 17,
+    "demand_load": 13.6,
+    "utilization_pct": 94.3,
+    "slot_cost_usd": 204.0
+  }
+]

@@ -1,0 +1,23 @@
+artifact_path: file:///D:/AI_projects/churn_prediction_game/mlruns/1/models/m-4cc9cfe23c3c40f09ab958a9a792f621/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.0
+model_id: m-4cc9cfe23c3c40f09ab958a9a792f621
+model_size_bytes: 367712
+model_uuid: m-4cc9cfe23c3c40f09ab958a9a792f621
+prompts: null
+run_id: 42df714d2eb64c41afb458244692dc91
+utc_time_created: '2026-02-21 20:28:57.940889'
